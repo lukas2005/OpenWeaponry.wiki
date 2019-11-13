@@ -1,4 +1,6 @@
-Example code
+# Crafting
+![](https://lukas2005.github.io/OpenWeaponry/detonator_card_crafting.png)
+# Example code
 
 ```lua
 local det = require("component").detonator;
